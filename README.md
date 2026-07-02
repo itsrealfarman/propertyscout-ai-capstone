@@ -3,7 +3,7 @@
 ### A Generalized, Memory-Enabled Real Estate Advisor Agent
 
 **Capstone Project — Kaggle 5-Day AI Agents Intensive (June 2026)**
-**Author:** Farman Ali — BS Software Engineering, Bahauddin Zakariya University (BZU), Multan
+**Author:** Farman Ali — BS Software Engineering, Emerson University, Multan
 
 ![PropertyScout AI Banner](PropertyScout_AI_Banner_560x280.png)
 
